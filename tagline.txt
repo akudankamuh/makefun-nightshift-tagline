@@ -1,0 +1,1 @@
+While you sleep, Nightshift audits every x402 payment — and prints its own mistakes.
